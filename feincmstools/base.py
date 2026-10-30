@@ -310,7 +310,7 @@ class Content(models.Model):
         context['content'] = self
         if hasattr(self, 'extra_context') and callable(self.extra_context):
             context.update(self.extra_context(kwargs['request']))
-        return render_to_string(template, context, context_instance=RequestContext(kwargs['request']))
+        return render_to_string(template, context, request=kwargs['request'])
 
     def __init__(self, *args, **kwargs):
         super(Content, self).__init__(*args, **kwargs)
