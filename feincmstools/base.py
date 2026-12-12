@@ -4,7 +4,7 @@ from collections import defaultdict
 import sys
 
 from django.db import models
-from django.utils.translation import ugettext_lazy as _
+from django.utils.translation import gettext_lazy as _
 
 from feincms.models import create_base_model
 from mptt.models import MPTTModel, MPTTModelBase
