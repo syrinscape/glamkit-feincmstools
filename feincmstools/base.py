@@ -248,7 +248,7 @@ class HierarchicalFeinCMSDocument(
     This defines and handles the 'parent' field in a similar way to feincms.Page
     """
 
-    parent = models.ForeignKey('self', verbose_name=_('Parent'), blank=True,
+    parent = models.ForeignKey('self', on_delete=models.CASCADE, verbose_name=_('Parent'), blank=True,
                                null=True, related_name='children')
     parent.parent_filter = True # Custom FeinCMS list_filter - see admin/filterspecs.py
 
